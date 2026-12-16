@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Taha Pishnahad</h1>
 <h3 align="center">A Junior python and kotlin developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tahapishnahad&label=Profile%20views&color=0e75b6&style=flat" alt="tahapishnahad" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=tahapishnahad&label=Profile%20views&color=0e75b6&style=flat" alt="tahapishnahad" /> </p>
 
 - 🔭 I’m currently working on [TahaLang](https://github.com/Tahapishnahad/TahaLang)
 
