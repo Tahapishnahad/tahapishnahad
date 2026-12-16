@@ -1,5 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Taha%20Pishnahad&fontSize=70&animation=fadeIn)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Python+Developer;Android+JetPack+Compose+Coder;Kotlin+Developer&font=Fira%20Code&center=true&width=500&height=50&duration=4000&pause=1000)](https://git.io/typing-svg)
+
 <h1 align="center">Hi 👋, I'm Taha Pishnahad</h1>
 <h3 align="center">A Junior python and kotlin developer</h3>
 
