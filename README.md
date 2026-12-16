@@ -1,3 +1,5 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Taha%20Pishnahad&fontSize=70&animation=fadeIn)
+
 <h1 align="center">Hi 👋, I'm Taha Pishnahad</h1>
 <h3 align="center">A Junior python and kotlin developer</h3>
 
@@ -25,3 +27,5 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tahapishnahad&show_icons=true&locale=en" alt="tahapishnahad" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tahapishnahad&" alt="tahapishnahad" /></p>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tahapishnahad&show_icons=true&theme=radical)
